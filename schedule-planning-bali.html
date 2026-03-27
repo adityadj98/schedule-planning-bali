@@ -1,0 +1,1739 @@
+ <!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Life OS : Schedule Planning Bali 2025</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;1,9..40,300&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #0a0a0f;
+    --bg2: #111118;
+    --bg3: #18181f;
+    --surface: #1e1e28;
+    --surface2: #252530;
+    --border: rgba(255,255,255,0.07);
+    --border2: rgba(255,255,255,0.12);
+    --text: #f0eff8;
+    --text2: #a09fb8;
+    --text3: #6b6a82;
+    --accent: #7c6ef0;
+    --accent2: #a594f9;
+    --green: #3fcf8e;
+    --amber: #f5a623;
+    --coral: #ff6b6b;
+    --pink: #f06292;
+    --teal: #26c6da;
+    --blue: #5c9cf5;
+    --purple: #b87af7;
+
+    --c-sleep: #1a2540;
+    --c-sleep-text: #6fa8e8;
+    --c-sleep-border: #3a6aa8;
+    --c-morning: #1a2e1f;
+    --c-morning-text: #5dbf7e;
+    --c-morning-border: #2f8a50;
+    --c-work: #201a38;
+    --c-work-text: #9b87f5;
+    --c-work-border: #5e4fc4;
+    --c-energy: #2a2010;
+    --c-energy-text: #e8a840;
+    --c-energy-border: #c47b20;
+    --c-skill: #2a1520;
+    --c-skill-text: #e87aaa;
+    --c-skill-border: #c45080;
+    --c-social: #0e2520;
+    --c-social-text: #40c89a;
+    --c-social-border: #1e8060;
+    --c-free: #1a1a22;
+    --c-free-text: #9898b8;
+    --c-free-border: #4a4a68;
+  }
+
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+
+  body {
+    background: var(--bg);
+    color: var(--text);
+    font-family: 'DM Sans', sans-serif;
+    font-size: 15px;
+    line-height: 1.6;
+    overflow-x: hidden;
+  }
+
+  /* GRAIN OVERLAY */
+  body::before {
+    content: '';
+    position: fixed;
+    inset: 0;
+    background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noise'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noise)' opacity='0.03'/%3E%3C/svg%3E");
+    pointer-events: none;
+    z-index: 9999;
+    opacity: 0.4;
+  }
+
+  /* HERO */
+  .hero {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 80px 60px;
+    position: relative;
+    overflow: hidden;
+  }
+
+  .hero-bg {
+    position: absolute;
+    inset: 0;
+    background:
+      radial-gradient(ellipse 700px 500px at 80% 30%, rgba(124,110,240,0.15) 0%, transparent 70%),
+      radial-gradient(ellipse 400px 300px at 20% 70%, rgba(63,207,142,0.08) 0%, transparent 60%),
+      radial-gradient(ellipse 300px 300px at 60% 80%, rgba(245,166,35,0.06) 0%, transparent 60%);
+  }
+
+  .hero-grid {
+    position: absolute;
+    inset: 0;
+    background-image:
+      linear-gradient(rgba(255,255,255,0.02) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(255,255,255,0.02) 1px, transparent 1px);
+    background-size: 60px 60px;
+  }
+
+  .hero-tag {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    background: rgba(124,110,240,0.12);
+    border: 0.5px solid rgba(124,110,240,0.3);
+    border-radius: 100px;
+    padding: 6px 16px;
+    font-size: 12px;
+    font-weight: 500;
+    color: var(--accent2);
+    letter-spacing: .08em;
+    text-transform: uppercase;
+    margin-bottom: 32px;
+    width: fit-content;
+  }
+
+  .hero-tag::before {
+    content: '';
+    width: 6px; height: 6px;
+    border-radius: 50%;
+    background: var(--green);
+    animation: pulse 2s ease-in-out infinite;
+  }
+
+  @keyframes pulse {
+    0%, 100% { opacity: 1; transform: scale(1); }
+    50% { opacity: 0.5; transform: scale(0.8); }
+  }
+
+  .hero h1 {
+    font-family: 'Syne', sans-serif;
+    font-size: clamp(52px, 8vw, 100px);
+    font-weight: 800;
+    line-height: 0.95;
+    letter-spacing: -0.03em;
+    margin-bottom: 12px;
+  }
+
+  .hero h1 span {
+    display: block;
+    background: linear-gradient(135deg, var(--accent2) 0%, var(--purple) 50%, var(--teal) 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+
+  .hero-subtitle {
+    font-size: 18px;
+    color: var(--text2);
+    max-width: 520px;
+    margin-top: 24px;
+    font-weight: 300;
+    line-height: 1.7;
+  }
+
+  .hero-stats {
+    display: flex;
+    gap: 40px;
+    margin-top: 60px;
+    flex-wrap: wrap;
+  }
+
+  .hero-stat {
+    position: relative;
+  }
+
+  .hero-stat-val {
+    font-family: 'Syne', sans-serif;
+    font-size: 36px;
+    font-weight: 700;
+    color: var(--text);
+  }
+
+  .hero-stat-label {
+    font-size: 12px;
+    color: var(--text3);
+    text-transform: uppercase;
+    letter-spacing: .08em;
+    margin-top: 2px;
+  }
+
+  .hero-stat::after {
+    content: '';
+    position: absolute;
+    right: -20px;
+    top: 10px;
+    bottom: 10px;
+    width: 0.5px;
+    background: var(--border2);
+  }
+
+  .hero-stat:last-child::after { display: none; }
+
+  /* SCROLL INDICATOR */
+  .scroll-hint {
+    position: absolute;
+    bottom: 40px;
+    left: 60px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    font-size: 12px;
+    color: var(--text3);
+    letter-spacing: .08em;
+    text-transform: uppercase;
+  }
+
+  .scroll-hint::before {
+    content: '';
+    display: block;
+    width: 40px;
+    height: 0.5px;
+    background: var(--text3);
+  }
+
+  /* NAVIGATION */
+  nav {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    background: rgba(10,10,15,0.85);
+    backdrop-filter: blur(20px);
+    border-bottom: 0.5px solid var(--border);
+    padding: 0 60px;
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    overflow-x: auto;
+    scrollbar-width: none;
+  }
+
+  nav::-webkit-scrollbar { display: none; }
+
+  .nav-item {
+    padding: 16px 20px;
+    font-size: 13px;
+    font-weight: 500;
+    color: var(--text3);
+    cursor: pointer;
+    white-space: nowrap;
+    border-bottom: 2px solid transparent;
+    transition: all .2s;
+    user-select: none;
+  }
+
+  .nav-item:hover { color: var(--text2); }
+  .nav-item.active { color: var(--accent2); border-bottom-color: var(--accent); }
+
+  /* SECTIONS */
+  section {
+    padding: 80px 60px;
+    border-bottom: 0.5px solid var(--border);
+    display: none;
+  }
+
+  section.active { display: block; }
+
+  .section-eyebrow {
+    font-size: 11px;
+    font-weight: 500;
+    letter-spacing: .12em;
+    text-transform: uppercase;
+    color: var(--accent2);
+    margin-bottom: 12px;
+  }
+
+  .section-title {
+    font-family: 'Syne', sans-serif;
+    font-size: clamp(32px, 4vw, 52px);
+    font-weight: 700;
+    line-height: 1.1;
+    letter-spacing: -0.02em;
+    margin-bottom: 16px;
+  }
+
+  .section-desc {
+    color: var(--text2);
+    font-size: 16px;
+    max-width: 600px;
+    font-weight: 300;
+    margin-bottom: 56px;
+  }
+
+  /* TIMELINE */
+  .timeline {
+    position: relative;
+    padding-left: 24px;
+  }
+
+  .timeline::before {
+    content: '';
+    position: absolute;
+    left: 0;
+    top: 0;
+    bottom: 0;
+    width: 1px;
+    background: linear-gradient(to bottom, transparent, var(--border2) 10%, var(--border2) 90%, transparent);
+  }
+
+  .t-group-title {
+    font-family: 'Syne', sans-serif;
+    font-size: 13px;
+    font-weight: 600;
+    color: var(--text3);
+    text-transform: uppercase;
+    letter-spacing: .1em;
+    margin: 36px 0 16px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+  }
+
+  .t-group-title::before {
+    content: '';
+    width: 8px; height: 8px;
+    border-radius: 50%;
+    background: var(--border2);
+    margin-left: -28px;
+    flex-shrink: 0;
+  }
+
+  .t-item {
+    display: grid;
+    grid-template-columns: 90px 1fr;
+    gap: 16px;
+    margin-bottom: 10px;
+    align-items: start;
+  }
+
+  .t-time {
+    font-family: 'Syne', sans-serif;
+    font-size: 13px;
+    font-weight: 600;
+    color: var(--text3);
+    padding-top: 12px;
+    text-align: right;
+    letter-spacing: .03em;
+  }
+
+  .t-block {
+    border-radius: 12px;
+    padding: 12px 16px;
+    border-left: 2px solid transparent;
+    transition: transform .15s;
+    cursor: default;
+  }
+
+  .t-block:hover { transform: translateX(3px); }
+
+  .t-block-title {
+    font-size: 14px;
+    font-weight: 500;
+    margin-bottom: 3px;
+  }
+
+  .t-block-desc {
+    font-size: 12px;
+    opacity: 0.7;
+    line-height: 1.5;
+  }
+
+  .b-sleep   { background: var(--c-sleep);   border-color: var(--c-sleep-border);   color: var(--c-sleep-text); }
+  .b-morning { background: var(--c-morning); border-color: var(--c-morning-border); color: var(--c-morning-text); }
+  .b-work    { background: var(--c-work);    border-color: var(--c-work-border);    color: var(--c-work-text); }
+  .b-energy  { background: var(--c-energy);  border-color: var(--c-energy-border);  color: var(--c-energy-text); }
+  .b-skill   { background: var(--c-skill);   border-color: var(--c-skill-border);   color: var(--c-skill-text); }
+  .b-social  { background: var(--c-social);  border-color: var(--c-social-border);  color: var(--c-social-text); }
+  .b-free    { background: var(--c-free);    border-color: var(--c-free-border);    color: var(--c-free-text); }
+
+  /* LEGEND */
+  .legend {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-bottom: 48px;
+  }
+
+  .leg {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+    font-size: 12px;
+    color: var(--text2);
+    background: var(--surface);
+    padding: 5px 12px;
+    border-radius: 100px;
+    border: 0.5px solid var(--border);
+  }
+
+  .leg-dot { width: 8px; height: 8px; border-radius: 50%; flex-shrink: 0; }
+
+  /* WEEKLY CHART */
+  .week-grid {
+    display: grid;
+    grid-template-columns: 70px repeat(7, 1fr);
+    gap: 4px;
+    font-size: 11px;
+  }
+
+  .wg-h { text-align: center; padding: 10px 4px; font-weight: 600; color: var(--text2); font-size: 12px; }
+  .wg-tl { color: var(--text3); padding: 6px 4px 6px 0; text-align: right; font-size: 11px; font-family: 'Syne', sans-serif; }
+  .wg-c {
+    border-radius: 8px;
+    padding: 8px 6px;
+    text-align: center;
+    font-size: 11px;
+    line-height: 1.3;
+    color: var(--text);
+    font-weight: 400;
+    min-height: 44px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .wg-work    { background: rgba(92,79,196,0.35); }
+  .wg-off     { background: rgba(63,207,142,0.15); border: 0.5px dashed rgba(63,207,142,0.3); color: var(--green); }
+  .wg-gym     { background: rgba(47,138,80,0.25); }
+  .wg-skill   { background: rgba(196,80,128,0.25); }
+  .wg-social  { background: rgba(30,128,96,0.25); }
+  .wg-rest    { background: rgba(74,74,104,0.25); color: var(--text2); }
+
+  /* TARGET CARDS */
+  .target-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 16px;
+    margin-top: 48px;
+  }
+
+  .target-card {
+    background: var(--surface);
+    border: 0.5px solid var(--border);
+    border-radius: 16px;
+    padding: 24px;
+    text-align: center;
+    transition: border-color .2s, transform .2s;
+  }
+
+  .target-card:hover { border-color: var(--border2); transform: translateY(-2px); }
+
+  .target-val {
+    font-family: 'Syne', sans-serif;
+    font-size: 32px;
+    font-weight: 700;
+    background: linear-gradient(135deg, var(--accent2), var(--teal));
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+
+  .target-label {
+    font-size: 12px;
+    color: var(--text3);
+    text-transform: uppercase;
+    letter-spacing: .07em;
+    margin-top: 6px;
+  }
+
+  /* SIDE HUSTLE */
+  .hustle-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    gap: 20px;
+  }
+
+  .hustle-card {
+    background: var(--surface);
+    border: 0.5px solid var(--border);
+    border-radius: 20px;
+    padding: 28px;
+    transition: all .2s;
+    position: relative;
+    overflow: hidden;
+  }
+
+  .hustle-card::before {
+    content: '';
+    position: absolute;
+    top: 0; left: 0; right: 0;
+    height: 2px;
+    background: var(--card-color, var(--accent));
+  }
+
+  .hustle-card:hover { border-color: var(--border2); transform: translateY(-3px); }
+
+  .hustle-icon {
+    width: 44px; height: 44px;
+    border-radius: 12px;
+    background: var(--card-bg, rgba(124,110,240,0.15));
+    display: flex; align-items: center; justify-content: center;
+    font-size: 20px;
+    margin-bottom: 16px;
+  }
+
+  .hustle-card-title {
+    font-family: 'Syne', sans-serif;
+    font-size: 18px;
+    font-weight: 600;
+    margin-bottom: 8px;
+    line-height: 1.2;
+  }
+
+  .hustle-card-desc {
+    font-size: 13px;
+    color: var(--text2);
+    line-height: 1.7;
+    margin-bottom: 16px;
+  }
+
+  .hustle-badges {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    margin-bottom: 20px;
+  }
+
+  .badge {
+    display: inline-block;
+    font-size: 11px;
+    padding: 3px 10px;
+    border-radius: 100px;
+    font-weight: 500;
+  }
+
+  .bd-start  { background: rgba(63,207,142,0.15); color: var(--green); border: 0.5px solid rgba(63,207,142,0.3); }
+  .bd-income { background: rgba(245,166,35,0.15); color: var(--amber); border: 0.5px solid rgba(245,166,35,0.3); }
+  .bd-diff   { background: rgba(124,110,240,0.15); color: var(--accent2); border: 0.5px solid rgba(124,110,240,0.3); }
+
+  .hustle-steps {
+    list-style: none;
+    border-top: 0.5px solid var(--border);
+    padding-top: 16px;
+  }
+
+  .hustle-steps li {
+    font-size: 12px;
+    color: var(--text2);
+    padding: 5px 0;
+    padding-left: 18px;
+    position: relative;
+    line-height: 1.5;
+  }
+
+  .hustle-steps li::before {
+    content: '→';
+    position: absolute;
+    left: 0;
+    color: var(--text3);
+    font-size: 11px;
+  }
+
+  /* ROADMAP TIMELINE */
+  .roadmap {
+    position: relative;
+    padding: 20px 0;
+  }
+
+  .roadmap-line {
+    position: absolute;
+    left: 20px;
+    top: 0;
+    bottom: 0;
+    width: 1px;
+    background: linear-gradient(to bottom, transparent, var(--border2) 5%, var(--border2) 95%, transparent);
+  }
+
+  .roadmap-item {
+    display: grid;
+    grid-template-columns: 50px 1fr;
+    gap: 20px;
+    margin-bottom: 32px;
+    align-items: start;
+  }
+
+  .roadmap-dot {
+    width: 40px; height: 40px;
+    border-radius: 50%;
+    background: var(--surface2);
+    border: 1px solid var(--border2);
+    display: flex; align-items: center; justify-content: center;
+    font-family: 'Syne', sans-serif;
+    font-size: 12px;
+    font-weight: 700;
+    color: var(--text2);
+    z-index: 1;
+    position: relative;
+  }
+
+  .roadmap-dot.active {
+    background: var(--accent);
+    border-color: var(--accent2);
+    color: white;
+    box-shadow: 0 0 20px rgba(124,110,240,0.4);
+  }
+
+  .roadmap-content {
+    background: var(--surface);
+    border: 0.5px solid var(--border);
+    border-radius: 14px;
+    padding: 20px;
+  }
+
+  .roadmap-month {
+    font-size: 11px;
+    font-weight: 600;
+    color: var(--text3);
+    text-transform: uppercase;
+    letter-spacing: .1em;
+    margin-bottom: 6px;
+  }
+
+  .roadmap-title {
+    font-family: 'Syne', sans-serif;
+    font-size: 16px;
+    font-weight: 600;
+    margin-bottom: 8px;
+  }
+
+  .roadmap-list {
+    list-style: none;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+  }
+
+  .roadmap-list li {
+    font-size: 12px;
+    background: var(--surface2);
+    border: 0.5px solid var(--border);
+    padding: 4px 10px;
+    border-radius: 100px;
+    color: var(--text2);
+  }
+
+  /* VISUAL CHARTS */
+  .chart-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 24px;
+    margin-bottom: 24px;
+  }
+
+  @media (max-width: 768px) {
+    .chart-row { grid-template-columns: 1fr; }
+    .hero { padding: 60px 24px; }
+    nav { padding: 0 24px; }
+    section { padding: 60px 24px; }
+    .week-grid { font-size: 10px; }
+    .hero h1 { font-size: 44px; }
+  }
+
+  .chart-card {
+    background: var(--surface);
+    border: 0.5px solid var(--border);
+    border-radius: 20px;
+    padding: 24px;
+  }
+
+  .chart-title {
+    font-family: 'Syne', sans-serif;
+    font-size: 14px;
+    font-weight: 600;
+    color: var(--text2);
+    text-transform: uppercase;
+    letter-spacing: .07em;
+    margin-bottom: 20px;
+  }
+
+  /* DONUT CHART */
+  .donut-wrap {
+    display: flex;
+    align-items: center;
+    gap: 28px;
+    flex-wrap: wrap;
+  }
+
+  .donut-svg { flex-shrink: 0; }
+
+  .donut-legend { display: flex; flex-direction: column; gap: 8px; }
+
+  .donut-leg-item {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 12px;
+    color: var(--text2);
+  }
+
+  .donut-leg-dot { width: 10px; height: 10px; border-radius: 50%; flex-shrink: 0; }
+  .donut-leg-val { font-family: 'Syne', sans-serif; font-weight: 600; color: var(--text); font-size: 13px; margin-left: auto; min-width: 36px; text-align: right; }
+
+  /* BAR CHART */
+  .bar-chart { display: flex; flex-direction: column; gap: 10px; }
+
+  .bar-item { display: flex; align-items: center; gap: 10px; }
+  .bar-label { font-size: 11px; color: var(--text2); min-width: 80px; text-align: right; }
+  .bar-track { flex: 1; height: 8px; background: var(--surface2); border-radius: 100px; overflow: hidden; }
+  .bar-fill { height: 100%; border-radius: 100px; transition: width 1s ease; }
+  .bar-val { font-size: 11px; color: var(--text3); min-width: 36px; font-family: 'Syne', sans-serif; font-weight: 600; }
+
+  /* INCOME PROJECTION */
+  .income-chart {
+    position: relative;
+    height: 200px;
+  }
+
+  /* HABIT TRACKER */
+  .habit-grid {
+    display: grid;
+    grid-template-columns: 120px 1fr;
+    gap: 8px;
+    align-items: center;
+  }
+
+  .habit-name { font-size: 12px; color: var(--text2); }
+
+  .habit-boxes {
+    display: flex;
+    gap: 3px;
+  }
+
+  .hb {
+    width: 14px; height: 14px;
+    border-radius: 3px;
+    background: var(--surface2);
+    transition: background .3s;
+    cursor: pointer;
+  }
+
+  .hb.done { background: var(--green); }
+  .hb.partial { background: var(--amber); }
+  .hb.skip { background: rgba(255,107,107,0.4); }
+
+  /* FOOTER */
+  footer {
+    background: var(--bg2);
+    border-top: 0.5px solid var(--border);
+    padding: 40px 60px;
+    text-align: center;
+    color: var(--text3);
+    font-size: 13px;
+  }
+
+  footer strong { color: var(--text2); font-weight: 500; }
+
+  .bday-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    background: linear-gradient(135deg, rgba(124,110,240,0.2), rgba(63,207,142,0.1));
+    border: 0.5px solid rgba(124,110,240,0.3);
+    border-radius: 100px;
+    padding: 8px 20px;
+    font-size: 13px;
+    color: var(--accent2);
+    margin-top: 16px;
+  }
+
+  /* ANIMATIONS */
+  @keyframes fadeUp {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+
+  .animate { animation: fadeUp .5s ease forwards; }
+
+  .stagger-1 { animation-delay: .05s; opacity: 0; }
+  .stagger-2 { animation-delay: .1s; opacity: 0; }
+  .stagger-3 { animation-delay: .15s; opacity: 0; }
+  .stagger-4 { animation-delay: .2s; opacity: 0; }
+
+  /* CANVA SECTION SPECIFIC */
+  .canva-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 16px;
+  }
+
+  .canva-card {
+    background: var(--surface);
+    border: 0.5px solid var(--border);
+    border-radius: 16px;
+    padding: 20px;
+    transition: all .2s;
+  }
+
+  .canva-card:hover { border-color: var(--border2); transform: translateY(-2px); }
+
+  .canva-tag {
+    display: inline-block;
+    font-size: 10px;
+    font-weight: 600;
+    letter-spacing: .08em;
+    text-transform: uppercase;
+    padding: 3px 10px;
+    border-radius: 100px;
+    margin-bottom: 12px;
+  }
+
+  .canva-title {
+    font-family: 'Syne', sans-serif;
+    font-size: 15px;
+    font-weight: 600;
+    margin-bottom: 8px;
+  }
+
+  .canva-desc { font-size: 12px; color: var(--text2); line-height: 1.6; }
+
+  /* PROGRESS BARS ANIMATED */
+  @keyframes grow { from { width: 0; } }
+
+  .bar-fill { animation: grow 1.2s ease forwards; }
+</style>
+</head>
+<body>
+
+<!-- HERO -->
+<div class="hero">
+  <div class="hero-bg"></div>
+  <div class="hero-grid"></div>
+  <div style="position:relative;z-index:1">
+    <div class="hero-tag">Life OS · Bali 2025–2026</div>
+    <h1>
+      Plan & Build for<br>
+      <span>UMR-Boy</span><br>
+      <span>To Survive</span>
+      in this Economy.
+    </h1>
+    <p class="hero-subtitle">
+      Jadwal hidup @owalah.gitu,  pria bergaji UMR yg sedang merantaw sendiri di Bali ingin menjadi pribadi yg sehat, produktif, dan membangun income ganda.
+    </p>
+    <div class="hero-stats">
+      <div class="hero-stat">
+        <div class="hero-stat-val">181cm</div>
+        <div class="hero-stat-label">Tinggi Badan</div>
+      </div>
+      <div class="hero-stat">
+        <div class="hero-stat-val">68kg</div>
+        <div class="hero-stat-label">Berat Badan</div>
+      </div>
+      <div class="hero-stat">
+        <div class="hero-stat-val">BMI 20.7</div>
+        <div class="hero-stat-label">Status Ideal</div>
+      </div>
+      <div class="hero-stat">
+        <div class="hero-stat-val">UMR</div>
+        <div class="hero-stat-label">Gaji</div>
+      </div>
+    </div>
+  </div>
+  <div class="scroll-hint">scroll to explore</div>
+</div>
+
+<!-- NAVIGATION -->
+<nav id="main-nav">
+  <div class="nav-item active" onclick="showSection('workday', this)">Hari Kerja</div>
+  <div class="nav-item" onclick="showSection('offday', this)">Hari Libur</div>
+  <div class="nav-item" onclick="showSection('weekly', this)">Mingguan</div>
+  <div class="nav-item" onclick="showSection('charts', this)">Visualisasi</div>
+  <div class="nav-item" onclick="showSection('hustle-data', this)">Side Hustle: Data</div>
+  <div class="nav-item" onclick="showSection('hustle-canva', this)">Side Hustle: Desain</div>
+  <div class="nav-item" onclick="showSection('roadmap', this)">Roadmap 12 Bulan</div>
+</nav>
+
+<!-- SECTION: WORKDAY -->
+<section id="sec-workday" class="active">
+  <div class="section-eyebrow">Pola Harian #01</div>
+  <h2 class="section-title">Hari Kerja</h2>
+  <p class="section-desc">Shift 9 to 5 : dioptimalkan agar tetap ada energi untuk olahraga pagi dan skill upgrade malam hari.</p>
+
+  <div class="legend">
+    <div class="leg"><div class="leg-dot" style="background:#3a6aa8"></div>Tidur</div>
+    <div class="leg"><div class="leg-dot" style="background:#2f8a50"></div>Pagi & Olahraga</div>
+    <div class="leg"><div class="leg-dot" style="background:#5e4fc4"></div>Kerja</div>
+    <div class="leg"><div class="leg-dot" style="background:#c47b20"></div>Makan & Energi</div>
+    <div class="leg"><div class="leg-dot" style="background:#c45080"></div>Skill Upgrade</div>
+    <div class="leg"><div class="leg-dot" style="background:#1e8060"></div>Sosial</div>
+    <div class="leg"><div class="leg-dot" style="background:#4a4a68"></div>Waktu Bebas</div>
+  </div>
+
+  <div class="timeline">
+    <div class="t-group-title">Malam Sebelumnya</div>
+    <div class="t-item">
+      <div class="t-time">22:30</div>
+      <div class="t-block b-sleep">
+        <div class="t-block-title">💤 Tidur Malam</div>
+        <div class="t-block-desc">Target: asleep sebelum 23:00 · 7 jam tidur berkualitas · matikan layar 30 menit sebelum</div>
+      </div>
+    </div>
+
+    <div class="t-group-title">Pagi : Energi & Tubuh</div>
+    <div class="t-item">
+      <div class="t-time">05:30</div>
+      <div class="t-block b-morning">
+        <div class="t-block-title">☀️ Ritual Bangun</div>
+        <div class="t-block-desc">Minum 500ml air putih · stretching 5 menit · hindari HP dalam 15 menit pertama</div>
+      </div>
+    </div>
+    <div class="t-item">
+      <div class="t-time">05:45</div>
+      <div class="t-block b-morning">
+        <div class="t-block-title">🏃 Olahraga Pagi</div>
+        <div class="t-block-desc">45–60 menit: lari 5K / gym / calisthenics · target 4x/minggu · konsistensi > intensitas</div>
+      </div>
+    </div>
+    <div class="t-item">
+      <div class="t-time">06:45</div>
+      <div class="t-block b-energy">
+        <div class="t-block-title">🍳 Sarapan & Persiapan</div>
+        <div class="t-block-desc">Mandi post-workout · sarapan protein tinggi (telur + oat / nasi + ayam) · siapkan bekal</div>
+      </div>
+    </div>
+
+    <div class="t-group-title">Commute & Buffer</div>
+    <div class="t-item">
+      <div class="t-time">07:30</div>
+      <div class="t-block b-free">
+        <div class="t-block-title">🛵 Perjalanan ke Kantor</div>
+        <div class="t-block-desc">Dengarkan podcast tech / audiobook finansial · bukan musik santai : gunakan waktu commute</div>
+      </div>
+    </div>
+    <div class="t-item">
+      <div class="t-time">08:30</div>
+      <div class="t-block b-work">
+        <div class="t-block-title">📋 Buffer Kerja</div>
+        <div class="t-block-desc">Review to-do hari ini · baca email & Slack · set prioritas 3 task utama hari ini</div>
+      </div>
+    </div>
+
+    <div class="t-group-title">Jam Kerja Utama</div>
+    <div class="t-item">
+      <div class="t-time">09:00–12:00</div>
+      <div class="t-block b-work">
+        <div class="t-block-title">💻 Deep Work Block 1</div>
+        <div class="t-block-desc">Analisis data · query SQL kompleks · membangun dashboard · modeling · matikan semua notif HP</div>
+      </div>
+    </div>
+    <div class="t-item">
+      <div class="t-time">12:00</div>
+      <div class="t-block b-energy">
+        <div class="t-block-title">🥗 Makan Siang + Istirahat Aktif</div>
+        <div class="t-block-desc">60 menit · makan bergizi (bukan junk food) · jalan kaki 10 menit setelah makan · jauhkan HP</div>
+      </div>
+    </div>
+    <div class="t-item">
+      <div class="t-time">13:00–15:30</div>
+      <div class="t-block b-work">
+        <div class="t-block-title">💻 Deep Work Block 2</div>
+        <div class="t-block-desc">Meeting · kolaborasi tim · presentasi insight · code review · dokumentasi temuan analisis</div>
+      </div>
+    </div>
+    <div class="t-item">
+      <div class="t-time">15:30</div>
+      <div class="t-block b-energy">
+        <div class="t-block-title">🍌 Snack Break</div>
+        <div class="t-block-desc">15 menit · buah / kacang / yogurt · istirahat mata dari layar · berdiri & gerak sebentar</div>
+      </div>
+    </div>
+    <div class="t-item">
+      <div class="t-time">15:45–17:00</div>
+      <div class="t-block b-work">
+        <div class="t-block-title">✅ Wrap-up & Finishing</div>
+        <div class="t-block-desc">Selesaikan task ringan · update tracker · balas email · dokumentasi hari ini · persiapkan esok</div>
+      </div>
+    </div>
+
+    <div class="t-group-title">Malam : Upgrade & Istirahat</div>
+    <div class="t-item">
+      <div class="t-time">17:00</div>
+      <div class="t-block b-free">
+        <div class="t-block-title">🛵 Pulang & Dekompresi</div>
+        <div class="t-block-desc">Commute pulang · ganti baju · makan malam ringan · "mode kerja OFF" : transisi penting</div>
+      </div>
+    </div>
+    <div class="t-item">
+      <div class="t-time">18:30–20:30</div>
+      <div class="t-block b-skill">
+        <div class="t-block-title">📚 Skill Upgrade Block</div>
+        <div class="t-block-desc">2 jam fokus: Python / ML / kursus online / portofolio / freelance project · Pomodoro 50/10</div>
+      </div>
+    </div>
+    <div class="t-item">
+      <div class="t-time">20:30–21:30</div>
+      <div class="t-block b-social">
+        <div class="t-block-title">💬 Waktu Sosial</div>
+        <div class="t-block-desc">Chat WA/Discord · video call keluarga · nongkrong ringan dekat kos · komunitas online</div>
+      </div>
+    </div>
+    <div class="t-item">
+      <div class="t-time">21:30</div>
+      <div class="t-block b-free">
+        <div class="t-block-title">🌙 Wind Down</div>
+        <div class="t-block-desc">Jauhkan layar · baca buku fisik · journaling 5 menit · persiapan tidur · terima kasih hari ini</div>
+      </div>
+    </div>
+    <div class="t-item">
+      <div class="t-time">22:30</div>
+      <div class="t-block b-sleep">
+        <div class="t-block-title">💤 Tidur</div>
+        <div class="t-block-desc">Target asleep pukul 23:00 · konsistensi jam tidur lebih penting dari durasi · gelap total ideal</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SECTION: OFFDAY -->
+<section id="sec-offday">
+  <div class="section-eyebrow">Pola Harian #02</div>
+  <h2 class="section-title">Hari Libur</h2>
+  <p class="section-desc">2 hari random per minggu : digunakan maksimal untuk deep learning, side project, dan recharge sosial.</p>
+
+  <div class="legend">
+    <div class="leg"><div class="leg-dot" style="background:#3a6aa8"></div>Tidur</div>
+    <div class="leg"><div class="leg-dot" style="background:#2f8a50"></div>Pagi & Olahraga</div>
+    <div class="leg"><div class="leg-dot" style="background:#c45080"></div>Skill & Proyek</div>
+    <div class="leg"><div class="leg-dot" style="background:#c47b20"></div>Makan & Energi</div>
+    <div class="leg"><div class="leg-dot" style="background:#1e8060"></div>Sosial</div>
+    <div class="leg"><div class="leg-dot" style="background:#4a4a68"></div>Me Time</div>
+  </div>
+
+  <div class="timeline">
+    <div class="t-group-title">Pagi Santai</div>
+    <div class="t-item">
+      <div class="t-time">23:00<br>–06:30</div>
+      <div class="t-block b-sleep">
+        <div class="t-block-title">💤 Tidur Lebih Panjang</div>
+        <div class="t-block-desc">7.5 jam · boleh lebih lama sedikit tapi tetap bangun konsisten : jangan sampai molor ke 9</div>
+      </div>
+    </div>
+    <div class="t-item">
+      <div class="t-time">06:30</div>
+      <div class="t-block b-morning">
+        <div class="t-block-title">🧘 Bangun Santai + Meditasi</div>
+        <div class="t-block-desc">Tidak perlu buru-buru · meditasi 10 menit (Headspace/Insight Timer) · kopi pagi tanpa HP</div>
+      </div>
+    </div>
+    <div class="t-item">
+      <div class="t-time">07:00</div>
+      <div class="t-block b-morning">
+        <div class="t-block-title">🏋️ Olahraga Intensif</div>
+        <div class="t-block-desc">60–90 menit: gym serius / lari pantai Sanur atau Kuta / futsal atau badminton bersama teman</div>
+      </div>
+    </div>
+    <div class="t-item">
+      <div class="t-time">08:30</div>
+      <div class="t-block b-energy">
+        <div class="t-block-title">🥞 Sarapan Proper</div>
+        <div class="t-block-desc">Masak sendiri atau warung favorit · makan santai tanpa HP · prioritas protein & sayuran</div>
+      </div>
+    </div>
+
+    <div class="t-group-title">Blok Produktif Utama</div>
+    <div class="t-item">
+      <div class="t-time">09:30–12:00</div>
+      <div class="t-block b-skill">
+        <div class="t-block-title">🧠 Deep Learning Session</div>
+        <div class="t-block-desc">2.5 jam tanpa gangguan: proyek portofolio · kursus intensif · membangun tool/dashboard · blog teknis</div>
+      </div>
+    </div>
+    <div class="t-item">
+      <div class="t-time">12:00</div>
+      <div class="t-block b-energy">
+        <div class="t-block-title">🍜 Makan Siang + Eksplorasi</div>
+        <div class="t-block-desc">90 menit · coba restoran/warung baru di Bali · jalan kaki santai · tidak ada agenda formal</div>
+      </div>
+    </div>
+    <div class="t-item">
+      <div class="t-time">13:30–16:00</div>
+      <div class="t-block b-skill">
+        <div class="t-block-title">💼 Side Project / Freelance Work</div>
+        <div class="t-block-desc">Kerjakan project berbayar · bikin konten LinkedIn · riset market · kirim proposal klien UMKM</div>
+      </div>
+    </div>
+
+    <div class="t-group-title">Sore : Sosial & Recharge</div>
+    <div class="t-item">
+      <div class="t-time">16:00–18:00</div>
+      <div class="t-block b-social">
+        <div class="t-block-title">🌴 Sosial Offline Bali</div>
+        <div class="t-block-desc">Nongkrong di kafe coworking (Dojo/Outpost) · komunitas tech Bali · olahraga bersama · sunset trip</div>
+      </div>
+    </div>
+    <div class="t-item">
+      <div class="t-time">18:00</div>
+      <div class="t-block b-free">
+        <div class="t-block-title">🌅 Me Time & Rekreasi</div>
+        <div class="t-block-desc">Sunset di pantai · nonton film · gaming · hobi pribadi · tidak perlu merasa bersalah menikmati ini</div>
+      </div>
+    </div>
+    <div class="t-item">
+      <div class="t-time">19:00</div>
+      <div class="t-block b-energy">
+        <div class="t-block-title">🍚 Makan Malam</div>
+        <div class="t-block-desc">Usahakan masak sendiri 3x/minggu untuk hemat & kontrol nutrisi · makan sebelum jam 20:00</div>
+      </div>
+    </div>
+    <div class="t-item">
+      <div class="t-time">20:00–21:30</div>
+      <div class="t-block b-skill">
+        <div class="t-block-title">📊 Review Mingguan + Planning</div>
+        <div class="t-block-desc">Evaluasi progress 7 hari · set target minggu depan · review keuangan & tabungan · journaling</div>
+      </div>
+    </div>
+    <div class="t-item">
+      <div class="t-time">21:30</div>
+      <div class="t-block b-free">
+        <div class="t-block-title">🌙 Wind Down</div>
+        <div class="t-block-desc">Baca buku · podcast santai · jauhkan HP 30 menit sebelum tidur</div>
+      </div>
+    </div>
+    <div class="t-item">
+      <div class="t-time">23:00</div>
+      <div class="t-block b-sleep">
+        <div class="t-block-title">💤 Tidur</div>
+        <div class="t-block-desc">Konsisten : tubuh butuh ritme sirkadian stabil walau hari libur</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SECTION: WEEKLY -->
+<section id="sec-weekly">
+  <div class="section-eyebrow">Pola Mingguan</div>
+  <h2 class="section-title">Distribusi 7 Hari</h2>
+  <p class="section-desc">Contoh pola shifting dengan libur Selasa & Jumat. Sesuaikan dengan jadwal aktual kamu.</p>
+
+  <div class="week-grid">
+    <div class="wg-h"></div>
+    <div class="wg-h">Sen</div>
+    <div class="wg-h" style="color:var(--green)">Sel ☆</div>
+    <div class="wg-h">Rab</div>
+    <div class="wg-h">Kam</div>
+    <div class="wg-h" style="color:var(--green)">Jum ☆</div>
+    <div class="wg-h">Sab</div>
+    <div class="wg-h">Min</div>
+
+    <div class="wg-tl">05:30–07:00</div>
+    <div class="wg-c wg-gym">Gym</div>
+    <div class="wg-c wg-gym">Lari Pantai</div>
+    <div class="wg-c wg-gym">Gym</div>
+    <div class="wg-c wg-gym">Yoga</div>
+    <div class="wg-c wg-gym">Gym Intensif</div>
+    <div class="wg-c wg-gym">Lari Pagi</div>
+    <div class="wg-c wg-rest">Rest Walk</div>
+
+    <div class="wg-tl">09:00–17:00</div>
+    <div class="wg-c wg-work">Kerja</div>
+    <div class="wg-c wg-off">Deep Learn 🧠</div>
+    <div class="wg-c wg-work">Kerja</div>
+    <div class="wg-c wg-work">Kerja</div>
+    <div class="wg-c wg-off">Side Project 💼</div>
+    <div class="wg-c wg-social">Komunitas</div>
+    <div class="wg-c wg-social">Keluarga</div>
+
+    <div class="wg-tl">18:30–20:30</div>
+    <div class="wg-c wg-skill">Kursus Online</div>
+    <div class="wg-c wg-social">Sosial Offline</div>
+    <div class="wg-c wg-skill">Portofolio</div>
+    <div class="wg-c wg-skill">Freelance Riset</div>
+    <div class="wg-c wg-social">Nongkrong</div>
+    <div class="wg-c wg-skill">Review Minggu</div>
+    <div class="wg-c wg-rest">Planning</div>
+  </div>
+
+  <div class="target-grid">
+    <div class="target-card">
+      <div class="target-val">4–5×</div>
+      <div class="target-label">Olahraga / Minggu</div>
+    </div>
+    <div class="target-card">
+      <div class="target-val">10–14 jam</div>
+      <div class="target-label">Skill Upgrade / Minggu</div>
+    </div>
+    <div class="target-card">
+      <div class="target-val">7–8 jam</div>
+      <div class="target-label">Tidur / Malam</div>
+    </div>
+    <div class="target-card">
+      <div class="target-val">2–3×</div>
+      <div class="target-label">Sosial Offline</div>
+    </div>
+    <div class="target-card">
+      <div class="target-val">3×</div>
+      <div class="target-label">Masak Sendiri</div>
+    </div>
+    <div class="target-card">
+      <div class="target-val">1–2×</div>
+      <div class="target-label">Konten LinkedIn</div>
+    </div>
+  </div>
+</section>
+
+<!-- SECTION: CHARTS -->
+<section id="sec-charts">
+  <div class="section-eyebrow">Data Visualisasi</div>
+  <h2 class="section-title">Hidup dalam Angka</h2>
+  <p class="section-desc">Breakdown waktu, energi, dan proyeksi income side hustle dalam grafik.</p>
+
+  <div class="chart-row">
+    <!-- DONUT: Time Distribution Workday -->
+    <div class="chart-card">
+      <div class="chart-title">Distribusi Waktu Hari Kerja (24 Jam)</div>
+      <div class="donut-wrap">
+        <svg class="donut-svg" width="140" height="140" viewBox="0 0 140 140">
+          <circle cx="70" cy="70" r="50" fill="none" stroke="#1e1e28" stroke-width="22"/>
+          <!-- Tidur: 7h = 29.2% = 105deg -->
+          <circle cx="70" cy="70" r="50" fill="none" stroke="#3a6aa8" stroke-width="22"
+            stroke-dasharray="314.16" stroke-dashoffset="0"
+            transform="rotate(-90 70 70)"
+            style="stroke-dasharray: calc(314.16 * 0.292) calc(314.16 * 0.708)"/>
+          <!-- Kerja: 8h = 33.3% -->
+          <circle cx="70" cy="70" r="50" fill="none" stroke="#5e4fc4" stroke-width="22"
+            transform="rotate(-90 70 70)"
+            style="stroke-dasharray: calc(314.16 * 0.333) calc(314.16 * 0.667); stroke-dashoffset: calc(-314.16 * 0.292)"/>
+          <!-- Skill: 2h = 8.3% -->
+          <circle cx="70" cy="70" r="50" fill="none" stroke="#c45080" stroke-width="22"
+            transform="rotate(-90 70 70)"
+            style="stroke-dasharray: calc(314.16 * 0.083) calc(314.16 * 0.917); stroke-dashoffset: calc(-314.16 * 0.625)"/>
+          <!-- Morning/Olahraga: 1.5h = 6.25% -->
+          <circle cx="70" cy="70" r="50" fill="none" stroke="#2f8a50" stroke-width="22"
+            transform="rotate(-90 70 70)"
+            style="stroke-dasharray: calc(314.16 * 0.0625) calc(314.16 * 0.9375); stroke-dashoffset: calc(-314.16 * 0.708)"/>
+          <!-- Sosial: 1h = 4.2% -->
+          <circle cx="70" cy="70" r="50" fill="none" stroke="#1e8060" stroke-width="22"
+            transform="rotate(-90 70 70)"
+            style="stroke-dasharray: calc(314.16 * 0.042) calc(314.16 * 0.958); stroke-dashoffset: calc(-314.16 * 0.77)"/>
+          <!-- Sisanya: Free/Commute/Makan: ~18% -->
+          <circle cx="70" cy="70" r="50" fill="none" stroke="#4a4a68" stroke-width="22"
+            transform="rotate(-90 70 70)"
+            style="stroke-dasharray: calc(314.16 * 0.188) calc(314.16 * 0.812); stroke-dashoffset: calc(-314.16 * 0.812)"/>
+          <text x="70" y="66" text-anchor="middle" fill="#f0eff8" font-family="Syne" font-size="22" font-weight="700">24</text>
+          <text x="70" y="82" text-anchor="middle" fill="#6b6a82" font-family="DM Sans" font-size="11">jam</text>
+        </svg>
+        <div class="donut-legend">
+          <div class="donut-leg-item"><div class="donut-leg-dot" style="background:#3a6aa8"></div>Tidur<span class="donut-leg-val">7 jam</span></div>
+          <div class="donut-leg-item"><div class="donut-leg-dot" style="background:#5e4fc4"></div>Kerja<span class="donut-leg-val">8 jam</span></div>
+          <div class="donut-leg-item"><div class="donut-leg-dot" style="background:#c45080"></div>Skill Upgrade<span class="donut-leg-val">2 jam</span></div>
+          <div class="donut-leg-item"><div class="donut-leg-dot" style="background:#2f8a50"></div>Olahraga<span class="donut-leg-val">1.5 jam</span></div>
+          <div class="donut-leg-item"><div class="donut-leg-dot" style="background:#1e8060"></div>Sosial<span class="donut-leg-val">1 jam</span></div>
+          <div class="donut-leg-item"><div class="donut-leg-dot" style="background:#4a4a68"></div>Commute/Makan<span class="donut-leg-val">4.5 jam</span></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- BAR: Weekly skill hours -->
+    <div class="chart-card">
+      <div class="chart-title">Jam Skill Upgrade / Minggu (Target)</div>
+      <div class="bar-chart">
+        <div class="bar-item">
+          <div class="bar-label">Python/ML</div>
+          <div class="bar-track"><div class="bar-fill" style="width:80%;background:var(--purple)"></div></div>
+          <div class="bar-val">4 jam</div>
+        </div>
+        <div class="bar-item">
+          <div class="bar-label">Visualisasi</div>
+          <div class="bar-track"><div class="bar-fill" style="width:50%;background:var(--teal)"></div></div>
+          <div class="bar-val">2.5 jam</div>
+        </div>
+        <div class="bar-item">
+          <div class="bar-label">Freelance Project</div>
+          <div class="bar-track"><div class="bar-fill" style="width:60%;background:var(--pink)"></div></div>
+          <div class="bar-val">3 jam</div>
+        </div>
+        <div class="bar-item">
+          <div class="bar-label">Konten/LinkedIn</div>
+          <div class="bar-track"><div class="bar-fill" style="width:30%;background:var(--blue)"></div></div>
+          <div class="bar-val">1.5 jam</div>
+        </div>
+        <div class="bar-item">
+          <div class="bar-label">Desain Canva</div>
+          <div class="bar-track"><div class="bar-fill" style="width:40%;background:var(--amber)"></div></div>
+          <div class="bar-val">2 jam</div>
+        </div>
+        <div class="bar-item">
+          <div class="bar-label">Review/Planning</div>
+          <div class="bar-track"><div class="bar-fill" style="width:20%;background:var(--green)"></div></div>
+          <div class="bar-val">1 jam</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="chart-row">
+    <!-- Income Projection -->
+    <div class="chart-card">
+      <div class="chart-title">Proyeksi Side Income (12 Bulan)</div>
+      <svg width="100%" height="200" viewBox="0 0 400 200" style="overflow:visible">
+        <defs>
+          <linearGradient id="incGrad" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0%" stop-color="#7c6ef0" stop-opacity="0.4"/>
+            <stop offset="100%" stop-color="#7c6ef0" stop-opacity="0"/>
+          </linearGradient>
+        </defs>
+        <!-- Grid lines -->
+        <line x1="0" y1="160" x2="380" y2="160" stroke="#1e1e28" stroke-width="1"/>
+        <line x1="0" y1="120" x2="380" y2="120" stroke="#1e1e28" stroke-width="1"/>
+        <line x1="0" y1="80" x2="380" y2="80" stroke="#1e1e28" stroke-width="1"/>
+        <line x1="0" y1="40" x2="380" y2="40" stroke="#1e1e28" stroke-width="1"/>
+        <!-- Y labels -->
+        <text x="-5" y="163" text-anchor="end" fill="#6b6a82" font-size="10" font-family="Syne">0</text>
+        <text x="-5" y="123" text-anchor="end" fill="#6b6a82" font-size="10" font-family="Syne">1jt</text>
+        <text x="-5" y="83" text-anchor="end" fill="#6b6a82" font-size="10" font-family="Syne">2jt</text>
+        <text x="-5" y="43" text-anchor="end" fill="#6b6a82" font-size="10" font-family="Syne">3jt</text>
+        <!-- Area fill -->
+        <path d="M0,160 L32,158 L64,152 L96,145 L128,135 L160,122 L192,108 L224,93 L256,78 L288,66 L320,54 L352,45 L380,42 L380,160 Z"
+          fill="url(#incGrad)"/>
+        <!-- Line -->
+        <path d="M0,160 L32,158 L64,152 L96,145 L128,135 L160,122 L192,108 L224,93 L256,78 L288,66 L320,54 L352,45 L380,42"
+          fill="none" stroke="var(--accent)" stroke-width="2" stroke-linejoin="round"/>
+        <!-- Data points -->
+        <circle cx="0" cy="160" r="3" fill="var(--accent)"/>
+        <circle cx="64" cy="152" r="3" fill="var(--accent)"/>
+        <circle cx="128" cy="135" r="3" fill="var(--accent)"/>
+        <circle cx="192" cy="108" r="3" fill="var(--accent)"/>
+        <circle cx="256" cy="78" r="3" fill="var(--accent)"/>
+        <circle cx="320" cy="54" r="3" fill="var(--accent)"/>
+        <circle cx="380" cy="42" r="3" fill="var(--accent2)"/>
+        <!-- Month labels -->
+        <text x="0" y="178" text-anchor="middle" fill="#6b6a82" font-size="9" font-family="DM Sans">Bln 1</text>
+        <text x="64" y="178" text-anchor="middle" fill="#6b6a82" font-size="9" font-family="DM Sans">Bln 3</text>
+        <text x="128" y="178" text-anchor="middle" fill="#6b6a82" font-size="9" font-family="DM Sans">Bln 5</text>
+        <text x="192" y="178" text-anchor="middle" fill="#6b6a82" font-size="9" font-family="DM Sans">Bln 7</text>
+        <text x="256" y="178" text-anchor="middle" fill="#6b6a82" font-size="9" font-family="DM Sans">Bln 9</text>
+        <text x="320" y="178" text-anchor="middle" fill="#6b6a82" font-size="9" font-family="DM Sans">Bln 11</text>
+        <text x="380" y="178" text-anchor="middle" fill="#a594f9" font-size="9" font-family="DM Sans">Bln 12</text>
+        <!-- Final value callout -->
+        <text x="370" y="32" text-anchor="middle" fill="var(--accent2)" font-size="12" font-family="Syne" font-weight="700">~3jt+</text>
+      </svg>
+      <div style="font-size:11px;color:var(--text3);margin-top:8px">*Estimasi gabungan: freelance + desain + konten. Hasil aktual bergantung konsistensi.</div>
+    </div>
+
+    <!-- Habit Tracker -->
+    <div class="chart-card">
+      <div class="chart-title">Habit Tracker : Contoh 4 Minggu</div>
+      <div style="display:flex;flex-direction:column;gap:10px;margin-top:8px">
+        <div style="display:grid;grid-template-columns:110px 1fr;align-items:center;gap:8px">
+          <div style="font-size:11px;color:var(--text2)">Olahraga</div>
+          <div style="display:flex;gap:3px;flex-wrap:wrap">
+            <div class="hb done"></div><div class="hb done"></div><div class="hb skip"></div><div class="hb done"></div><div class="hb done"></div><div class="hb done"></div><div class="hb"></div>
+            <div class="hb done"></div><div class="hb done"></div><div class="hb done"></div><div class="hb"></div><div class="hb done"></div><div class="hb done"></div><div class="hb skip"></div>
+            <div class="hb done"></div><div class="hb done"></div><div class="hb done"></div><div class="hb done"></div><div class="hb"></div><div class="hb done"></div><div class="hb done"></div>
+            <div class="hb done"></div><div class="hb done"></div><div class="hb done"></div><div class="hb done"></div><div class="hb done"></div><div class="hb"></div><div class="hb done"></div>
+          </div>
+        </div>
+        <div style="display:grid;grid-template-columns:110px 1fr;align-items:center;gap:8px">
+          <div style="font-size:11px;color:var(--text2)">Skill Upgrade</div>
+          <div style="display:flex;gap:3px;flex-wrap:wrap">
+            <div class="hb done"></div><div class="hb done"></div><div class="hb done"></div><div class="hb done"></div><div class="hb"></div><div class="hb partial"></div><div class="hb"></div>
+            <div class="hb done"></div><div class="hb done"></div><div class="hb done"></div><div class="hb done"></div><div class="hb done"></div><div class="hb"></div><div class="hb"></div>
+            <div class="hb done"></div><div class="hb done"></div><div class="hb partial"></div><div class="hb done"></div><div class="hb done"></div><div class="hb done"></div><div class="hb"></div>
+            <div class="hb done"></div><div class="hb done"></div><div class="hb done"></div><div class="hb done"></div><div class="hb done"></div><div class="hb done"></div><div class="hb partial"></div>
+          </div>
+        </div>
+        <div style="display:grid;grid-template-columns:110px 1fr;align-items:center;gap:8px">
+          <div style="font-size:11px;color:var(--text2)">Tidur &lt; 23:00</div>
+          <div style="display:flex;gap:3px;flex-wrap:wrap">
+            <div class="hb done"></div><div class="hb done"></div><div class="hb skip"></div><div class="hb done"></div><div class="hb done"></div><div class="hb done"></div><div class="hb partial"></div>
+            <div class="hb done"></div><div class="hb done"></div><div class="hb done"></div><div class="hb done"></div><div class="hb done"></div><div class="hb done"></div><div class="hb"></div>
+            <div class="hb done"></div><div class="hb done"></div><div class="hb done"></div><div class="hb done"></div><div class="hb partial"></div><div class="hb done"></div><div class="hb done"></div>
+            <div class="hb done"></div><div class="hb done"></div><div class="hb done"></div><div class="hb done"></div><div class="hb done"></div><div class="hb done"></div><div class="hb done"></div>
+          </div>
+        </div>
+        <div style="display:grid;grid-template-columns:110px 1fr;align-items:center;gap:8px">
+          <div style="font-size:11px;color:var(--text2)">Konten/LinkedIn</div>
+          <div style="display:flex;gap:3px;flex-wrap:wrap">
+            <div class="hb"></div><div class="hb done"></div><div class="hb"></div><div class="hb done"></div><div class="hb"></div><div class="hb done"></div><div class="hb"></div>
+            <div class="hb done"></div><div class="hb"></div><div class="hb partial"></div><div class="hb"></div><div class="hb done"></div><div class="hb"></div><div class="hb done"></div>
+            <div class="hb"></div><div class="hb done"></div><div class="hb done"></div><div class="hb"></div><div class="hb done"></div><div class="hb"></div><div class="hb done"></div>
+            <div class="hb done"></div><div class="hb"></div><div class="hb done"></div><div class="hb done"></div><div class="hb"></div><div class="hb done"></div><div class="hb done"></div>
+          </div>
+        </div>
+        <div style="display:flex;gap:16px;margin-top:8px">
+          <div style="display:flex;align-items:center;gap:5px;font-size:11px;color:var(--text3)"><div class="hb done" style="flex-shrink:0"></div>Done</div>
+          <div style="display:flex;align-items:center;gap:5px;font-size:11px;color:var(--text3)"><div class="hb partial" style="flex-shrink:0"></div>Partial</div>
+          <div style="display:flex;align-items:center;gap:5px;font-size:11px;color:var(--text3)"><div class="hb skip" style="flex-shrink:0"></div>Skip</div>
+          <div style="display:flex;align-items:center;gap:5px;font-size:11px;color:var(--text3)"><div class="hb" style="flex-shrink:0"></div>Rest</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SECTION: SIDE HUSTLE DATA -->
+<section id="sec-hustle-data">
+  <div class="section-eyebrow">Income Stream #01</div>
+  <h2 class="section-title">Side Hustle: Data Analyst</h2>
+  <p class="section-desc">Leverage skill utama kamu : SQL, Python, visualisasi data : untuk membangun income tambahan yang realistis dan scalable.</p>
+
+  <div class="hustle-grid">
+    <div class="hustle-card" style="--card-color:var(--accent);--card-bg:rgba(124,110,240,0.1)">
+      <div class="hustle-icon">📊</div>
+      <div class="hustle-card-title">Freelance Data Analyst</div>
+      <div class="hustle-badges">
+        <span class="badge bd-start">Mulai: Bulan 1</span>
+        <span class="badge bd-income">Rp 500k sampai 3jt/project</span>
+        <span class="badge bd-diff">Difficulty: ⭐⭐</span>
+      </div>
+      <div class="hustle-card-desc">Platform Fastwork, Projects.co.id, Upwork. Bangun 3 project showcase di GitHub dulu sebelum bid. Mulai dari project kecil untuk dapat review pertama.</div>
+      <ul class="hustle-steps">
+        <li>Buat profil Fastwork dengan foto profesional & deskripsi spesifik (ex: "SQL + Tableau untuk e-commerce")</li>
+        <li>Upload 3 proyek portofolio: analisis penjualan, dashboard marketing, cohort analysis</li>
+        <li>Bid 5 to 10 project kecil (Rp 200 to 500k) untuk bangun rating, lalu naikkan harga</li>
+        <li>Targetkan 1 to 2 project/bulan sambil kerja : 8 to 12 jam ekstra per proyek</li>
+        <li>Milestone: Rp 500k di bulan 2, Rp 2jt di bulan 5, Rp 5jt di bulan 9</li>
+      </ul>
+    </div>
+
+    <div class="hustle-card" style="--card-color:var(--teal);--card-bg:rgba(38,198,218,0.1)">
+      <div class="hustle-icon">🏢</div>
+      <div class="hustle-card-title">Dashboard UMKM Bali</div>
+      <div class="hustle-badges">
+        <span class="badge bd-start">Mulai: Bulan 2</span>
+        <span class="badge bd-income">Rp 1jt–5jt/client</span>
+        <span class="badge bd-diff">Difficulty: ⭐⭐⭐</span>
+      </div>
+      <div class="hustle-card-desc">UMKM pariwisata Bali (villa, restoran, tour operator) butuh laporan penjualan & analitik tapi tidak bisa hire data analyst full-time. Ini celah besar.</div>
+      <ul class="hustle-steps">
+        <li>Identifikasi target: villa boutique, restoran turis, toko oleh-oleh premium di area Seminyak/Canggu/Ubud</li>
+        <li>Buat paket starter: "Setup Looker Studio untuk bisnis kamu" seharga Rp 1.5–2jt sekali jadi</li>
+        <li>Tawarkan retainer bulanan Rp 500k–1jt untuk update dashboard & laporan rutin</li>
+        <li>Networking via komunitas bisnis Bali (BaliConnect, grup WA pengusaha lokal)</li>
+        <li>Cukup 3–4 client retainer = Rp 2–4jt/bulan passive-ish income</li>
+      </ul>
+    </div>
+
+    <div class="hustle-card" style="--card-color:var(--pink);--card-bg:rgba(240,98,146,0.1)">
+      <div class="hustle-icon">✍️</div>
+      <div class="hustle-card-title">Konten Data di LinkedIn</div>
+      <div class="hustle-badges">
+        <span class="badge bd-start">Mulai: Bulan 1</span>
+        <span class="badge bd-income">Rp 500k–3jt/bulan (6+ bln)</span>
+        <span class="badge bd-diff">Difficulty: ⭐</span>
+      </div>
+      <div class="hustle-card-desc">Buat konten edukasi data analyst: SQL tips, career advice, "day in the life data analyst UMR Bali". Audiens Indonesia sangat lapar konten ini.</div>
+      <ul class="hustle-steps">
+        <li>Format konten: carousel "5 SQL Query yang Bikin Atasan Kamu Kagum", thread Python tricks</li>
+        <li>Posting 3–4x/minggu : konsistensi lebih penting dari kualitas sempurna di awal</li>
+        <li>Monetisasi via afiliasi kursus Dicoding/RevoU (komisi 10–20%), endorsement tools</li>
+        <li>Setelah 1000 follower: tawarkan konsultasi karir 1-on-1 Rp 150k/sesi</li>
+        <li>Bonus: LinkedIn membantu mendapat klien freelance langsung tanpa platform pihak ketiga</li>
+      </ul>
+    </div>
+
+    <div class="hustle-card" style="--card-color:var(--amber);--card-bg:rgba(245,166,35,0.1)">
+      <div class="hustle-icon">🎓</div>
+      <div class="hustle-card-title">Mentoring & Mini Course</div>
+      <div class="hustle-badges">
+        <span class="badge bd-start">Mulai: Bulan 4</span>
+        <span class="badge bd-income">Rp 200k–500k/jam</span>
+        <span class="badge bd-diff">Difficulty: ⭐⭐</span>
+      </div>
+      <div class="hustle-card-desc">Setelah portofolio & personal branding terbentuk, buka sesi 1-on-1 atau buat mini course yang bisa dijual berulang kali tanpa effort tambahan.</div>
+      <ul class="hustle-steps">
+        <li>Platform 1-on-1: Superprof, langsung dari LinkedIn/WA, atau booking.page gratis</li>
+        <li>Buat mini-course Notion: "SQL untuk Pemula dari Nol ke Siap Kerja" : jual Rp 99k</li>
+        <li>Upload ke Gumroad : satu kali buat, income terus-menerus (passive)</li>
+        <li>Atau live cohort 2 minggu via Zoom: 10 peserta × Rp 500k = Rp 5jt dalam 2 minggu</li>
+        <li>Testimoni dari mentee = bukti sosial untuk naikkan harga freelance</li>
+      </ul>
+    </div>
+
+    <div class="hustle-card" style="--card-color:var(--green);--card-bg:rgba(63,207,142,0.1)">
+      <div class="hustle-icon">🤖</div>
+      <div class="hustle-card-title">Automation & Python Script</div>
+      <div class="hustle-badges">
+        <span class="badge bd-start">Mulai: Bulan 3</span>
+        <span class="badge bd-income">Rp 500k–4jt/project</span>
+        <span class="badge bd-diff">Difficulty: ⭐⭐⭐</span>
+      </div>
+      <div class="hustle-card-desc">Banyak bisnis kecil mau automasi laporan, scraping data, atau notifikasi WhatsApp otomatis tapi tidak tahu caranya. Kamu bisa jadi solusi mereka.</div>
+      <ul class="hustle-steps">
+        <li>Jenis project: auto-report email harian, scraping kompetitor, notif WA via API</li>
+        <li>Tools: Python + Pandas + schedule/cron + WhatsApp Business API</li>
+        <li>Harga: Rp 500k (script sederhana) hingga Rp 4jt (full automation pipeline)</li>
+        <li>Posting showcase di GitHub + LinkedIn → klien datang sendiri setelah beberapa bulan</li>
+        <li>Potensial recurring: maintenance fee Rp 200–500k/bulan per client</li>
+      </ul>
+    </div>
+
+    <div class="hustle-card" style="--card-color:var(--blue);--card-bg:rgba(92,156,245,0.1)">
+      <div class="hustle-icon">📝</div>
+      <div class="hustle-card-title">Technical Writing & Blog</div>
+      <div class="hustle-badges">
+        <span class="badge bd-start">Mulai: Bulan 2</span>
+        <span class="badge bd-income">Rp 200k–1jt/artikel</span>
+        <span class="badge bd-diff">Difficulty: ⭐</span>
+      </div>
+      <div class="hustle-card-desc">Tulis artikel tutorial data di Medium (English) atau blog tech Indonesia. Perusahaan tech sering bayar untuk artikel berkualitas tentang tools mereka.</div>
+      <ul class="hustle-steps">
+        <li>Mulai di Medium dengan program Partner : dibayar per baca artikel (pasif)</li>
+        <li>Topik laku: "Python vs Excel for Data Analysis", "Tableau Tutorial for Beginners"</li>
+        <li>Pitch ke blog Dicoding, Pacmann, RevoU untuk artikel berbayar Rp 500k–1jt/artikel</li>
+        <li>SEO artikel bahasa Inggris di Medium bisa generate $50 sampai 200/bulan dalam 6 bulan</li>
+        <li>Artikel = portfolio sekaligus marketing diri sendiri</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- SECTION: SIDE HUSTLE CANVA -->
+<section id="sec-hustle-canva">
+  <div class="section-eyebrow">Income Stream #02</div>
+  <h2 class="section-title">Side Hustle: Graphic Design (Canva)</h2>
+  <p class="section-desc">Kombinasi skill desain Canva + data kamu adalah kekuatan unik : bisa bikin infografis data, materi marketing, hingga template yang dijual pasif.</p>
+
+  <div class="canva-grid">
+    <div class="canva-card">
+      <div class="canva-tag" style="background:rgba(124,110,240,0.15);color:var(--accent2)">Template Digital</div>
+      <div class="canva-title">Jual Canva Template</div>
+      <div class="canva-desc">Buat dan jual template Canva untuk konten creator, UMKM, dan HR di Etsy, Creative Market, atau Tokopedia Digital. Satu template bisa terjual ribuan kali.</div>
+      <div style="margin-top:12px;font-size:11px;color:var(--text3)">
+        <div style="margin-bottom:4px;color:var(--text2);font-weight:500">Template yang laku keras:</div>
+        <div>→ Social media bundle (Instagram + TikTok cover + Story)</div>
+        <div>→ Pitch deck / presentasi bisnis profesional</div>
+        <div>→ HR: template kontrak kerja, struktur organisasi, KPI tracker</div>
+        <div>→ Infografis data untuk laporan tahunan</div>
+        <div style="margin-top:8px;color:var(--amber)">Harga jual: Rp 25k–150k/template · Platform: Tokopedia/Etsy/Gumroad</div>
+      </div>
+    </div>
+
+    <div class="canva-card">
+      <div class="canva-tag" style="background:rgba(63,207,142,0.15);color:var(--green)">Social Media</div>
+      <div class="canva-title">Social Media Manager untuk UMKM</div>
+      <div class="canva-desc">Banyak UMKM Bali butuh konten Instagram & TikTok tapi tidak punya waktu atau skill desain. Paket bulanan sangat menguntungkan karena recurring.</div>
+      <div style="margin-top:12px;font-size:11px;color:var(--text3)">
+        <div style="margin-bottom:4px;color:var(--text2);font-weight:500">Yang kamu tawarkan:</div>
+        <div>→ 12–16 post Instagram/bulan + caption + jadwal posting</div>
+        <div>→ Story template set (5 desain dapat digunakan terus)</div>
+        <div>→ Cover TikTok + thumbnail YouTube konsisten</div>
+        <div>→ Monthly analytics report (nilai tambah dari skill data kamu!)</div>
+        <div style="margin-top:8px;color:var(--amber)">Paket: Rp 800k–2.5jt/bulan · Target: 3–5 client UMKM Bali</div>
+      </div>
+    </div>
+
+    <div class="canva-card">
+      <div class="canva-tag" style="background:rgba(245,166,35,0.15);color:var(--amber)">Infografis Data</div>
+      <div class="canva-title">Data Infografis & Visual Report</div>
+      <div class="canva-desc">Ini adalah UNIQUE SELLING POINT kamu : gabungan skill data analyst + desain Canva. Tidak banyak orang bisa melakukan ini dengan baik.</div>
+      <div style="margin-top:12px;font-size:11px;color:var(--text3)">
+        <div style="margin-bottom:4px;color:var(--text2);font-weight:500">Use case spesifik:</div>
+        <div>→ Annual report visual untuk startup / NGO</div>
+        <div>→ Infografis riset pasar untuk konsultan bisnis</div>
+        <div>→ Data storytelling deck untuk pitch investor</div>
+        <div>→ Visualisasi survei karyawan untuk HR</div>
+        <div style="margin-top:8px;color:var(--amber)">Harga premium: Rp 1.5jt–6jt/project · Durasi: 3–7 hari</div>
+      </div>
+    </div>
+
+    <div class="canva-card">
+      <div class="canva-tag" style="background:rgba(240,98,146,0.15);color:var(--pink)">Event & Branding</div>
+      <div class="canva-title">Materi Event & Brand Kit</div>
+      <div class="canva-desc">Event di Bali banyak banget : festival, workshop, yoga retreat, wedding. Semua butuh desain flyer, banner, dan materi promosi yang cepat jadi.</div>
+      <div style="margin-top:12px;font-size:11px;color:var(--text3)">
+        <div style="margin-bottom:4px;color:var(--text2);font-weight:500">Layanan yang bisa ditawarkan:</div>
+        <div>→ Brand kit lengkap: logo (Canva), color palette, font pairing, mockup</div>
+        <div>→ Event pack: flyer + poster + story Instagram + banner digital</div>
+        <div>→ Print-ready design: banner spanduk, X-banner, leaflet</div>
+        <div>→ Presentasi company profile untuk pitching</div>
+        <div style="margin-top:8px;color:var(--amber)">Harga: Rp 300k–3jt tergantung paket · Repeat client tinggi</div>
+      </div>
+    </div>
+
+    <div class="canva-card">
+      <div class="canva-tag" style="background:rgba(38,198,218,0.15);color:var(--teal)">Digital Product</div>
+      <div class="canva-title">E-Book & Workbook Digital</div>
+      <div class="canva-desc">Buat e-book atau workbook yang dijual sekali, terjual berkali-kali. Gabungkan keahlian data kamu dengan desain rapi untuk produk premium yang convert.</div>
+      <div style="margin-top:12px;font-size:11px;color:var(--text3)">
+        <div style="margin-bottom:4px;color:var(--text2);font-weight:500">Ide produk spesifik:</div>
+        <div>→ "Panduan Karir Data Analyst Indonesia" : e-book 40 halaman</div>
+        <div>→ "Excel to Python: Transition Workbook" untuk profesional</div>
+        <div>→ "UMKM Analytics Starter Kit" : template + panduan</div>
+        <div>→ "30-Day Data Portfolio Challenge" : workbook harian</div>
+        <div style="margin-top:8px;color:var(--amber)">Jual di: Gumroad, Tokopedia Digital · Harga: Rp 49k–199k</div>
+      </div>
+    </div>
+
+    <div class="canva-card">
+      <div class="canva-tag" style="background:rgba(92,156,245,0.15);color:var(--blue)">Komunitas & Kelas</div>
+      <div class="canva-title">Kelas Canva untuk Pemula</div>
+      <div class="canva-desc">Banyak ibu rumah tangga, UMKM, atau pegawai kantoran yang mau bisa Canva tapi bingung mulai dari mana. Kamu bisa jadi guru mereka.</div>
+      <div style="margin-top:12px;font-size:11px;color:var(--text3)">
+        <div style="margin-bottom:4px;color:var(--text2);font-weight:500">Format yang bisa dicoba:</div>
+        <div>→ Live Zoom class 2 jam: "Canva untuk UMKM dari Nol" · 20 peserta × Rp 150k</div>
+        <div>→ Mini course recorded di Teachable/Gumroad: Rp 79k sekali beli</div>
+        <div>→ Posting free tips Canva di TikTok/Instagram untuk build audiens dulu</div>
+        <div>→ Workshop offline di coworking space Bali (Dojo, Outpost) → networking bonus</div>
+        <div style="margin-top:8px;color:var(--amber)">Potensi: Rp 1–3jt per sesi live · pasif dari recorded course</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SECTION: ROADMAP -->
+<section id="sec-roadmap">
+  <div class="section-eyebrow">Timeline 12 Bulan</div>
+  <h2 class="section-title">Roadmap Menuju 30 Tahun</h2>
+  <p class="section-desc">Dari titik nol hingga side income yang stabil : step by step, bulan per bulan. Mulai sekarang, panen bulan 6.</p>
+
+  <div class="roadmap">
+    <div class="roadmap-line"></div>
+
+    <div class="roadmap-item">
+      <div class="roadmap-dot active">1</div>
+      <div class="roadmap-content">
+        <div class="roadmap-month">Bulan 1 : Fondasi</div>
+        <div class="roadmap-title">Setup & Mulai Bangun</div>
+        <ul class="roadmap-list">
+          <li>Buat GitHub · upload 1 project portofolio</li>
+          <li>Optimasi LinkedIn profile (foto, headline, about)</li>
+          <li>Install & latihan Python dasar (Pandas, Matplotlib)</li>
+          <li>Post pertama di LinkedIn tentang pengalaman kerja</li>
+          <li>Buat akun Canva Pro (gratis 30 hari trial)</li>
+          <li>Riset niche template Canva yang laku di Tokopedia</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="roadmap-item">
+      <div class="roadmap-dot active">2</div>
+      <div class="roadmap-content">
+        <div class="roadmap-month">Bulan 2 : Aksi Pertama</div>
+        <div class="roadmap-title">Bid Pertama & Project Perdana</div>
+        <ul class="roadmap-list">
+          <li>Upload project ke-2 dan ke-3 di GitHub</li>
+          <li>Daftar Fastwork · buat 2–3 gig dengan harga terjangkau</li>
+          <li>Bid 5–10 project kecil di Fastwork/Projects.co.id</li>
+          <li>Selesaikan 1 Canva template pack · upload ke Tokopedia</li>
+          <li>Mulai posting rutin LinkedIn (3x/minggu)</li>
+          <li>Identifikasi 3 UMKM Bali sebagai target prospek</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="roadmap-item">
+      <div class="roadmap-dot">3</div>
+      <div class="roadmap-content">
+        <div class="roadmap-month">Bulan 3 : Momentum</div>
+        <div class="roadmap-title">Review Pertama & Naikkan Rate</div>
+        <ul class="roadmap-list">
+          <li>Target: 2–3 review berbintang di Fastwork</li>
+          <li>Naikkan harga gig 20–30% setelah 3 review</li>
+          <li>Hubungi 1 UMKM Bali untuk demo dashboard gratis</li>
+          <li>Pelajari Tableau/Looker Studio lebih dalam</li>
+          <li>Buat Python automation script pertama (sebagai showcase)</li>
+          <li>Upload 3 Canva template baru ke Tokopedia/Gumroad</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="roadmap-item">
+      <div class="roadmap-dot">4–5</div>
+      <div class="roadmap-content">
+        <div class="roadmap-month">Bulan 4–5 : Scaling</div>
+        <div class="roadmap-title">Client Pertama & Passive Income Mulai</div>
+        <ul class="roadmap-list">
+          <li>Dapatkan 1 client UMKM Bali dengan retainer bulanan</li>
+          <li>Mulai buat mini course SQL (outline dulu, record nanti)</li>
+          <li>Mulai belajar Machine Learning dasar (scikit-learn)</li>
+          <li>Buka slot mentoring 1-on-1 via Superprof</li>
+          <li>Mulai posting di Medium (1 artikel/2 minggu)</li>
+          <li>Total template Canva: 10+ item di toko digital</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="roadmap-item">
+      <div class="roadmap-dot">6</div>
+      <div class="roadmap-content">
+        <div class="roadmap-month">Bulan 6 : Milestone Tengah</div>
+        <div class="roadmap-title">Evaluasi & Fokus Stream Terbaik</div>
+        <ul class="roadmap-list">
+          <li>Review: mana income stream yang paling menghasilkan?</li>
+          <li>Fokus 60% energi pada stream terbaik, kurangi yang lemah</li>
+          <li>Naikkan rate freelance ke level menengah</li>
+          <li>Target income side: Rp 1.5–3jt/bulan sudah tercapai</li>
+          <li>Pertimbangkan: apakah perlu resign atau double down?</li>
+          <li>Celebrate ulang tahun ke-30 dengan angka nyata!</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="roadmap-item">
+      <div class="roadmap-dot">7–9</div>
+      <div class="roadmap-content">
+        <div class="roadmap-month">Bulan 7–9 : Spesialisasi</div>
+        <div class="roadmap-title">Niche Down & Premium Positioning</div>
+        <ul class="roadmap-list">
+          <li>Pilih spesialisasi: Marketing Analytics / Product Analytics / Pariwisata</li>
+          <li>Naikkan harga semua layanan 40–60%</li>
+          <li>Launch mini course pertama · target 50 pembeli</li>
+          <li>Bangun mailing list dari konten LinkedIn/Medium</li>
+          <li>Pertimbangkan bikin portofolio website sendiri</li>
+          <li>Income target: Rp 3–5jt/bulan dari side hustle</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="roadmap-item">
+      <div class="roadmap-dot">10–12</div>
+      <div class="roadmap-content">
+        <div class="roadmap-month">Bulan 10–12 : Momentum Penuh</div>
+        <div class="roadmap-title">Sistem Berjalan, Income Stabil</div>
+        <ul class="roadmap-list">
+          <li>3–5 client retainer UMKM berjalan otomatis</li>
+          <li>Passive income dari course + template sudah mengalir</li>
+          <li>Mentoring reguler 4–8 sesi/bulan</li>
+          <li>Pertimbangkan: freelance sambil kerja atau full freelance?</li>
+          <li>Income target side hustle: Rp 4–8jt/bulan</li>
+          <li>Kamu sudah punya 2 income stream : gaji + bisnis sendiri</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div style="font-size:14px;color:var(--text2);margin-bottom:8px">Dibuat khusus untuk perjalanan hidupmu di Bali 🌴</div>
+  <div>Ingat: <strong>konsistensi kecil setiap hari</strong> mengalahkan usaha besar yang sporadis.</div>
+  <div style="margin-top:6px">Tidak ada yang harus sempurna di bulan pertama. Yang penting <strong>mulai hari ini.</strong></div>
+  <div class="bday-badge">🎂 Selamat menyambut usia 30 pada versi terbaikmu sedang dibangun sekarang</div>
+</footer>
+
+<script>
+  function showSection(id, el) {
+    document.querySelectorAll('section').forEach(s => s.classList.remove('active'));
+    document.querySelectorAll('.nav-item').forEach(n => n.classList.remove('active'));
+    document.getElementById('sec-' + id).classList.add('active');
+    el.classList.add('active');
+    window.scrollTo({ top: document.getElementById('main-nav').offsetTop, behavior: 'smooth' });
+  }
+</script>
+</body>
+</html>
